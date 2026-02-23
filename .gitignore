@@ -1,0 +1,17 @@
+DATA/
+
+models_and_outputs/
+*.pkl
+*joblib
+*.h5
+.hdf5
+.onnx
+.pt
+.pth
+*.html
+
+
+*.csv
+*.parquet
+
+LICENSE.txt
